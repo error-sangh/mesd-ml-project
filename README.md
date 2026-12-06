@@ -115,8 +115,7 @@ mesd-ml-project/
 │   ├── raw/                # Original MESD data
 │   └── processed/          # Preprocessed datasets
 ├── notebooks/
-│   ├── 03_baseline_models.ipynb
-│   └── MESD_project.ipynb
+│   ├── MESD_project.ipynb
 ├── figures/                # Experimental plots (PDF and PNG)
 ├── pyproject.toml
 ├── uv.lock
