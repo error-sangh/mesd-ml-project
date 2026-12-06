@@ -3,6 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 
-# Data: download instructions in README
-data/raw/*.json
-data/processed/
+# # Data: download instructions in README
+# data/raw/*.json
+# data/processed/
